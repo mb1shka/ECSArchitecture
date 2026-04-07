@@ -1,0 +1,54 @@
+MASTER PALETTE (48)
+A) Свет / облака / туман (10)
+#FFFFFF
+#FFF6FF
+#F7F3FF
+#F3EFFF
+#E9F1FF
+#DDE6FF
+#C9D6FF
+#BFD0FF
+#D7FFF3
+#FFF6ED
+B) Розово‑лиловая “магия” (10)
+#F7B6E6
+#F2A1C8
+#F18AD9
+#E57AE8
+#D06BEE
+#B874F3
+#9D7AF1
+#8E86B8
+#BFB6D6
+#D8D2E6
+C) Небесные/лучи/вода (10)
+#BFE8FF
+#9DD9FF
+#7EC6FF
+#5BAAF2
+#3E86D6
+#AFFFF0
+#7FEAD9
+#49CFC7
+#2FB6D6
+#1E90C8
+D) Тёплые (трава в солнце/дерево/золото/лиса/кожа) (10)
+#FFF1B8
+#FFD86A
+#FFB36B
+#F59AA8
+#FFE1D0
+#FFF1E4
+#F3A06F
+#D57A61
+#C99A6B
+#E9D7C7
+E) Контуры / глубина / “подземелье без чёрного” (8)
+#3B3B66
+#2D2A5A
+#1F2550
+#3B2B4F
+#2B2748
+#2B2A55
+#9A4E5E
+#8F7C80

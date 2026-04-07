@@ -1,0 +1,198 @@
+Мышонок:
+Fur Base: #D8D2E6
+Fur Shadow: #BFB6D6
+Fur Deep Shadow: #8E86B8
+Fur Highlight: #F7F3FF
+Ear / Nose Pink: #F2A1C8
+Eye (dark plum): #3B2B4F
+Optional Dream Tint (подсветка): #BFE8FF
+
+Собака:
+Fur Base: #E9D7C7
+Fur Shadow: #CDB8A8
+Fur Deep Shadow: #8F7C80 (чуть “пыльный”, чтобы не было грязи)
+Fur Highlight: #FFF6ED
+Spot/Detail (caramel): #C99A6B
+Nose / Eye (soft dark): #2B2748
+Collar/Charm Accent (gold): #FFD86A
+Optional Cool Bounce (от неба): #DDE6FF
+
+Лиса:
+Fur Base: #F3A06F
+Fur Shadow: #D57A61
+Fur Deep Shadow: #9A4E5E (уходит в розово‑сливовый — dreamcore вайб)
+Fur Highlight: #FFE1D0
+Belly / Tail Tip Cream: #FFF1E4
+Ear Inner Pink: #F59AA8
+Eye / Nose (dark indigo): #2D2A5A
+Optional Weirdcore Accent (mint glow): #7FEAD9
+
+Панда:
+Fur White Base: #F3EFFF
+Fur White Shadow: #DDE6FF
+Fur White Deep Shadow: #C9D6FF
+Patch Base (indigo): #2B2A55
+Patch Shadow (deeper): #1F2550
+Patch Highlight (soft): #3B3B66
+Cheek / Cute Accent Pink: #F7B6E6
+Optional Halo Tint: #BFE8FF
+
+Быстрые правила, чтобы всё выглядело “dream/weird”, но не мрачно
+Тени делай цветными, не серыми: лавандовые/голубые (#C9D6FF, #BFB6D6).
+Контур не чёрный: используй #2D2A5A или #1F2550.
+Добавляй “bounce light” от неба на верхние/боковые грани: #DDE6FF или #BFE8FF.
+Для weirdcore‑нотки — маленький акцент мятой/золотом (#7FEAD9, #FFD86A) на глазах/ошейнике/аксессуаре.
+
+1) Роли для тайлсетов (рецепты материалов)
+Общие правила (для всех уровней)
+Контур/самые тёмные детали: #2D2A5A или #1F2550 (не чёрный).
+Воздушная перспектива/дымка: #E9F1FF → #DDE6FF → #C9D6FF.
+Магические/интерактивные предметы (ключи, подсветка, “кликабельность”): золото #FFD86A + свечение #FFF1B8 или мята #7FEAD9.
+
+
+A) Земля (трава / вода / дерево / камень)
+Трава (dreamcore, чуть “мятная”, чтобы не спорила с небом)
+Highlight: #D7FFF3
+Base: #AFFFF0
+Shadow: #7FEAD9
+Deep Shadow: #49CFC7
+Line/Details: #2D2A5A
+Если нужна “теплее, сказочнее” (под солнечным светом):
+
+- Добавь блик #FFF1B8 точечно на верхушки.
+
+Вода (небо отражается, мягкая)
+Highlight: #E9F1FF
+Base: #BFE8FF
+Mid: #9DD9FF
+Shadow: #7EC6FF
+Deep: #3E86D6
+Line (волны/контур): #2D2A5A
+
+Дерево (ствол/ветки + листва под пастельным светом)
+Кора
+- Highlight: #FFE1D0
+- Base: #E9D7C7
+- Shadow: #C99A6B
+- Deep: #8F7C80
+- Line: #2D2A5A
+
+Листва (светлая, чтобы не уходить в “реализм”)
+- Highlight: #D7FFF3
+- Base: #AFFFF0
+- Shadow: #7FEAD9
+- Deep: #49CFC7
+- Sparkle (опционально): #FFF1B8
+
+Камень / земля (сказочный камень, не серый)
+Highlight: #F3EFFF
+Base: #DDE6FF
+Shadow: #C9D6FF
+Deep: #3B3B66
+Crack/Line: #2D2A5A
+
+B) Замок к небу (комнаты, сундуки, ключи, скрижали)
+
+Стены / штукатурка (светлая лаванда)
+Highlight: #FFFFFF
+Base: #F3EFFF
+Shadow: #DDE6FF
+Deep: #C9D6FF
+Line: #2D2A5A
+Мрамор / колонны (чуть холоднее, с “божественным” бликом)
+Highlight: #FFF6FF
+Base: #E9F1FF
+Shadow: #DDE6FF
+Veins (тонкие): #BFB6D6
+Line: #2D2A5A
+
+Металл (замковая фурнитура) — “золото из сна”
+Glow: #FFF1B8
+Base: #FFD86A
+Shadow: #C99A6B
+Deep: #8F7C80
+Line: #2D2A5A
+Сундук (дерево + золото)
+Wood Highlight: #FFE1D0
+Wood Base: #E9D7C7
+Wood Shadow: #C99A6B
+Metal Glow: #FFF1B8
+Metal Base: #FFD86A
+Line: #2D2A5A
+
+Скрижаль / руны (магия читается сразу)
+Tablet Base: #DDE6FF
+Tablet Shadow: #C9D6FF
+Rune Glow (вариант 1, розовый): #F7B6E6
+Rune Glow (вариант 2, мята): #7FEAD9
+Deep/Line: #2D2A5A
+
+C) Подземелье (подвал/страшно, но “не мрачно”)
+Идея: держим темноту индиго‑фиолетовой, а страх делаем через неестественные пастельные свечения (розово‑лиловое/мятное), чтобы оставаться в dreamcore.
+
+Общий “каменный” набор подземелья
+Mist Highlight: #E9F1FF (редко, как туман)
+Stone Base: #C9D6FF
+Stone Shadow: #3B3B66
+Deep: #2D2A5A
+Abyss: #1F2550
+Слизь/плесень (weirdcore, но не токсично‑тёмная)
+Glow: #D7FFF3
+Base: #7FEAD9
+Shadow: #49CFC7
+Line: #1F2550
+
+“Проклятая” подсветка (для опасных объектов/ловушек)
+Glow 1: #F7B6E6
+Glow 2: #D06BEE
+Deep: #2D2A5A
+Core highlight: #FFF6FF
+
+2) Ужатая MASTER‑палитра на 32 цвета (универсальная)
+Эта версия закрывает: фон/FX, тайлы всех трёх зон, UI/контуры, и NPC.
+
+MASTER 32 (Hex)
+Свет/облака
+1. #FFFFFF
+2. #FFF6FF
+3. #F3EFFF
+4. #E9F1FF
+5. #DDE6FF
+6. #C9D6FF
+
+Розово‑лиловая магия
+7. #F7B6E6
+8. #F2A1C8
+9. #F18AD9
+10. #D06BEE
+11. #9D7AF1
+12. #8E86B8
+
+Небо/вода
+13. #BFE8FF
+14. #9DD9FF
+15. #7EC6FF
+16. #5BAAF2
+17. #3E86D6
+
+Мята/бирюза (weirdcore акценты + трава/слизь)
+18. #D7FFF3
+19. #AFFFF0
+20. #7FEAD9
+21. #49CFC7
+
+Тёплые (лиса/дерево/золото/кожа)
+22. #FFF1B8
+23. #FFD86A
+24. #FFB36B
+25. #F59AA8
+26. #FFE1D0
+27. #E9D7C7
+28. #C99A6B
+29. #D57A61
+
+Глубина/контуры (подземелье + читабельность)
+30. #3B3B66
+31. #2D2A5A
+32. #1F2550
+
