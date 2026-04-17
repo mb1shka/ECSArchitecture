@@ -6,14 +6,14 @@ import entity.IEntity;
 
 import javax.swing.*;
 import java.awt.*;
-import java.awt.image.BufferedImage;
 import java.time.LocalDateTime;
 
 public class CamomilePanel extends JPanel {
 
     GameSettingsConstants gameSettings = new GameSettingsConstants();
 
-    IEntity currentEntity = null;
+    /// Костыль, т.к. paintComponent() является protected, импортируется из JPanel, и в него нельзя передать IEntity
+    private IEntity currentEntity = null;
 
     private CamomilePanel() {
         this.setPreferredSize(new Dimension(gameSettings.screenWidth, gameSettings.screenHeight));
@@ -33,10 +33,6 @@ public class CamomilePanel extends JPanel {
     }
 
     public void update(IEntity entity) {
-        //TODO: update
-        System.out.println("Происходит апдейт" + LocalDateTime.now().getMinute() + " " + LocalDateTime.now().getSecond());
-
-        /// Записываем текущую изменяемую ентити в переменную
         currentEntity = entity;
     }
 
@@ -56,12 +52,9 @@ public class CamomilePanel extends JPanel {
             return;
         }
 
+        //TODO: сейчас ничего не видно т.к. current по-дефолту "пустой"
         g2.drawImage(((SpriteComponent) component).current, 25, 25, this.gameSettings.tileSize,
                 this.gameSettings.tileSize, null);
-
-        /// Обнуляем текущую изменяемую ентити
-        currentEntity = null;
-
 
         g2.dispose();
     }

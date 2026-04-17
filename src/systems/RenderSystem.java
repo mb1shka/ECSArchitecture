@@ -7,7 +7,6 @@ import engine.CamomilePanel;
 import entity.IEntity;
 
 import javax.swing.*;
-import java.util.Map;
 
 public class RenderSystem extends ISystem {
 
