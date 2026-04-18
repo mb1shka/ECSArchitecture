@@ -1,5 +1,6 @@
 package systems;
 
+import components.IComponent;
 import entity.EntityManager;
 import entity.IEntity;
 
@@ -8,17 +9,22 @@ import java.util.Map;
 
 abstract public class ISystem {
 
-    private final Class<?>[] componentsClasses;
+    private final Class<? extends IComponent>[] componentsClasses;
     private final Map<Integer, IEntity> entities = new HashMap<>();
 
     public abstract void update();
 
-    public ISystem(Class<?>... componentsClasses) {
+    @SafeVarargs
+    public ISystem(Class<? extends IComponent>... componentsClasses) {
         this.componentsClasses = componentsClasses;
     }
 
     public void addEntity(IEntity entity) {
         entities.put(entity.getId(), entity);
+    }
+
+    protected Class<? extends IComponent>[] getComponents() {
+        return this.componentsClasses;
     }
 
     public void removeEntity(int entityId) {
@@ -29,12 +35,26 @@ abstract public class ISystem {
         return entities;
     }
 
+    /// Безопасное получение компонента с проверкой инварианта
+    @SuppressWarnings("unchecked")
+    protected <T extends IComponent> T requireComponent(IEntity entity, Class<T> componentClass) {
+        T component = entity.getComponent(componentClass);
+        if (component == null) {
+            throw new IllegalStateException(
+                    "Сущность " + entity + " находится в " + this.getClass().getSimpleName() +
+                            ", но у неё отсутствует " + componentClass.getSimpleName() +
+                            ". Баг в isApplySystem()."
+            );
+        }
+        return component;
+    }
+
     /// Проверяем что сущность ещё не в системе, и у неё есть все нужные компоненты.
     public boolean isApplySystem(IEntity entity) {
         if (entities.containsKey(entity.getId())) {
             return false;
         }
-        for (Class<?> componentsClass : componentsClasses) {
+        for (Class<? extends IComponent> componentsClass : componentsClasses) {
             if (entity.getComponent(componentsClass) == null) {
                 return false;
             }

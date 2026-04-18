@@ -30,6 +30,7 @@ public class SpriteComponent implements IComponent {
         this.backRightLeg = backRightLeg; this.backLeftLeg = backLeftLeg;
         this.rightRightLeg = rightRightLeg; this.rightLeftLeg = rightLeftLeg;
         this.leftRightLeg = leftRightLeg; this.leftLeftLeg = leftLeftLeg;
+        this.current = front;
     };
 
     public static SpriteComponent loadPlayerSprites() {
