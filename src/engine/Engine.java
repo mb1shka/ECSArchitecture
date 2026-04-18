@@ -3,9 +3,6 @@ import components.*;
 import entity.EntityManager;
 import entity.EntityType;
 import entity.IEntity;
-import systems.ISystem;
-import systems.MovementSystem;
-import systems.RenderSystem;
 import systems.SystemManager;
 
 import javax.swing.*;
@@ -48,8 +45,4 @@ public class Engine {
         );
         systemManager.addEntity(entity);
     }
-
-
-
-
 }

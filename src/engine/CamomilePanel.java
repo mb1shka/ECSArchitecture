@@ -3,10 +3,10 @@ package engine;
 import components.IComponent;
 import components.SpriteComponent;
 import entity.IEntity;
+import systems.MovementSystem;
 
 import javax.swing.*;
 import java.awt.*;
-import java.time.LocalDateTime;
 
 public class CamomilePanel extends JPanel {
 
@@ -20,10 +20,7 @@ public class CamomilePanel extends JPanel {
         this.setBackground(Color.DARK_GRAY);
         /// По идее эта настройка может улучшить производительность при рендере
         this.setDoubleBuffered(true);
-
-        //TODO: подключить систему keyHandler? нет, мы просто JPanel заставим слушать клавиатуру.
-        // систему мы будем подключать, но не для этого
-        //this.addKeyListener(keyHandler);
+        this.addKeyListener(MovementSystem.getKeyHandler());
     }
 
     private static final CamomilePanel camomilePanel = new CamomilePanel();
@@ -52,6 +49,8 @@ public class CamomilePanel extends JPanel {
             return;
         }
 
+        //TODO: взять у entity координаты и отрисовать по ним для проверки, а на будущее у
+        // плеера вообще координаты отрисовки - ровно посередине экрана (можно задать в конструкторе при создании)
         //TODO: сейчас ничего не видно т.к. current по-дефолту "пустой"
         g2.drawImage(((SpriteComponent) component).current, 25, 25, this.gameSettings.tileSize,
                 this.gameSettings.tileSize, null);

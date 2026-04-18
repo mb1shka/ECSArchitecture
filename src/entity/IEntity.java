@@ -14,5 +14,5 @@ abstract public class IEntity {
     abstract public Map<Class<?>, IComponent> getComponents();
     abstract public void addComponent(IComponent component);
     abstract public <T> void deleteComponent(Class<T> clazz);
-    abstract public <T> IComponent getComponent(Class<T> clazz);
+    abstract public <T extends IComponent> T getComponent(Class<T> clazz);
 }
